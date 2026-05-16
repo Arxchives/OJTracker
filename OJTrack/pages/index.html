@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BFP OJT Portal | Apply</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+  <div class="wrapper">
+    <!-- LEFT -->
+    <div class="left">
+      <div>
+        <div class="left-logo">
+          <div class="logo-badge">
+  <img src="/assets/images/BFP.jpg" alt="BFP Logo">
+</div>
+          <span class="logo-name">OJT Portal</span>
+        </div>
+        <div class="left-heading">Bureau of Fire Protection OJT Application Portal</div>
+        <div class="left-sub">Submit your application online and track your approval status in real time.</div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-text"><strong>Document Submission</strong> MOA, Resume, medical certificate &amp; more.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-text"><strong>Verification &amp; Acceptance</strong>BFP Personnel review, interview, and acceptance letter issuance.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-text"><strong>MOA Processing</strong> School–BFP agreement signing and notarization.</div>
+          </div>
+        </div>
+      </div>
+      <div class="left-footer">© 2026 Bureau of Fire Protection · OJT Application Portal</div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <div class="right-title">Welcome back</div>
+      <div class="right-sub">Sign in to check your application status.</div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label class="form-label">Email address</label>
+          <input id="email" class="form-input" type="email" placeholder="JuanDelaCruz@school.edu.ph" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input id="password" class="form-input" type="password" placeholder="••••••••" required />
+        </div>
+        <button type="submit" class="btn-primary login-button">Sign in</button>
+        <div id="loginError" class="error-message"></div>
+      </form>
+
+      <div class="signup-link">New applicant? <a href="/pages/student/register.html">Start your application →</a></div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/login-user.js"></script>
+</body>
+</html>
